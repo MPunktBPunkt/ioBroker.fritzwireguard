@@ -10,6 +10,8 @@ Netzwerkgeräte, WAN-Status und FritzBox-Infos als ioBroker-Datenpunkte bereit u
 über einen integrierten **TCP Tunnel Manager**, einzelne Adapter selektiv mit Geräten im
 entfernten Netz zu verbinden — ohne den restlichen Traffic anderer Adapter zu beeinflussen.
 
+**Plattform:** Nur **Linux** (`wg-quick`, `wg`, `ip`). Windows und macOS werden nicht unterstützt. ioBroker nicht als root betreiben — siehe [README.md](./README.md#requirements).
+
 [![Donate](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal)](https://www.paypal.com/donate/?business=martin%40bchmnn.de&currency_code=EUR)
 
 ---

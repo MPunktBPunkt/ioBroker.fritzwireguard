@@ -1,6 +1,6 @@
 {
   "name": "iobroker.fritzwireguard",
-  "version": "0.2.37",
+  "version": "0.2.38",
   "description": "ioBroker adapter: WireGuard VPN to a remote FritzBox with optional TR-064 and TCP tunnel manager",
   "author": {
     "name": "MPunktBPunkt",
@@ -24,6 +24,9 @@
   "engines": {
     "node": ">=22"
   },
+  "os": [
+    "linux"
+  ],
   "dependencies": {
     "@iobroker/adapter-core": "^3.4.3"
   },
@@ -59,9 +62,5 @@
   "bugs": {
     "url": "https://github.com/MPunktBPunkt/ioBroker.fritzwireguard/issues"
   },
-  "readmeFilename": "README.md",
-  "publishConfig": {
-    "access": "public",
-    "provenance": true
-  }
+  "readmeFilename": "README.md"
 }

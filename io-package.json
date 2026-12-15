@@ -1,11 +1,33 @@
 {
   "common": {
     "name": "fritzwireguard",
-    "version": "0.2.37",
+    "version": "0.2.38",
     "news": {
+      "0.2.38": {
+        "en": "Latest-repository review: English Web-UI and runtime logs, standard logging only, i18n/news fixes, Linux platform note, poll interval capped at 3600s",
+        "de": "Review fürs Latest-Repo: Web-UI und Laufzeit-Logs auf Englisch, nur Standard-Logging, i18n/News-Fixes, Linux-Hinweis, Poll-Intervall max. 3600s",
+        "ru": "Проверка для latest-репозитория: Web-UI и логи на английском, только стандартное логирование, исправления i18n/news, заметка про Linux, интервал опроса до 3600 с",
+        "pt": "Revisão para o repositório latest: Web-UI e logs em inglês, apenas logging padrão, correções i18n/news, nota Linux, intervalo de poll até 3600s",
+        "nl": "Review voor latest-repo: Web-UI en logs in het Engels, alleen standaard logging, i18n/news-fixes, Linux-opmerking, poll-interval max. 3600s",
+        "fr": "Revue pour le dépôt latest : Web-UI et journaux en anglais, journalisation standard uniquement, corrections i18n/news, note Linux, intervalle de poll plafonné à 3600 s",
+        "it": "Revisione per il repository latest: Web-UI e log in inglese, solo logging standard, fix i18n/news, nota Linux, intervallo poll max 3600s",
+        "es": "Revisión para latest: Web-UI y logs en inglés, solo logging estándar, correcciones i18n/news, aviso Linux, intervalo de poll máx. 3600s",
+        "pl": "Przegląd pod latest: Web-UI i logi po angielsku, tylko standardowe logowanie, poprawki i18n/news, informacja o Linuxie, interwał poll do 3600s",
+        "uk": "Огляд для latest: Web-UI та логи англійською, лише стандартне логування, виправлення i18n/news, примітка Linux, інтервал опитування до 3600 с",
+        "zh-cn": "latest 仓库审查：Web-UI 与运行日志改为英语，仅标准日志，i18n/news 修复，Linux 说明，轮询间隔上限 3600 秒"
+      },
       "0.2.37": {
         "en": "Re-resolve WireGuard Endpoint (MyFRITZ) on stale handshake before full reconnect; keep /32 host routes; test Node.js 26; fix Admin quick-start line breaks",
-        "de": "WireGuard-Endpoint (MyFRITZ) bei veraltetem Handshake neu auflösen vor vollem Reconnect; /32-Host-Routen erhalten; Tests mit Node.js 26; Zeilenumbrüche im Admin-Schnellstart"
+        "de": "WireGuard-Endpoint (MyFRITZ) bei veraltetem Handshake neu auflösen vor vollem Reconnect; /32-Host-Routen erhalten; Tests mit Node.js 26; Zeilenumbrüche im Admin-Schnellstart",
+        "ru": "Повторное разрешение WireGuard Endpoint (MyFRITZ) при устаревшем handshake перед полным переподключением; маршруты /32; тесты Node.js 26; переносы строк в Admin",
+        "pt": "Re-resolver endpoint WireGuard (MyFRITZ) com handshake antigo antes de reconectar; rotas /32; testes Node.js 26; quebras de linha no Admin",
+        "nl": "WireGuard-endpoint (MyFRITZ) opnieuw oplossen bij verouderde handshake vóór volledige reconnect; /32-routes; Node.js 26-tests; regelafbrekingen Admin",
+        "fr": "Nouvelle résolution de l’endpoint WireGuard (MyFRITZ) si handshake obsolète avant reconnexion complète ; routes /32 ; tests Node.js 26 ; sauts de ligne Admin",
+        "it": "Risoluzione endpoint WireGuard (MyFRITZ) su handshake scaduto prima della riconnessione; route /32; test Node.js 26; a capo nell’Admin",
+        "es": "Re-resolver endpoint WireGuard (MyFRITZ) con handshake antiguo antes de reconectar; rutas /32; pruebas Node.js 26; saltos de línea en Admin",
+        "pl": "Ponowne rozwiązanie endpointu WireGuard (MyFRITZ) przy starym handshake przed reconnect; trasy /32; testy Node.js 26; łamanie linii w Admin",
+        "uk": "Повторне вирішення WireGuard Endpoint (MyFRITZ) при застарілому handshake перед reconnect; маршрути /32; тести Node.js 26; переноси рядків Admin",
+        "zh-cn": "握手过期时先重新解析 WireGuard 端点(MyFRITZ)再完整重连；保留 /32 主机路由；Node.js 26 测试；Admin 换行修复"
       },
       "0.2.36": {
         "en": "Reduce log noise: per-connection tunnel traffic logged at debug instead of info",

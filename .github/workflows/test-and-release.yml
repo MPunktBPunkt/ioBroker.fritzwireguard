@@ -31,7 +31,8 @@ jobs:
     strategy:
       matrix:
         node-version: [22.x, 24.x, 26.x]
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        # Linux-only adapter (package.json "os"); WireGuard tooling is not available on Windows/macOS runners.
+        os: [ubuntu-latest]
     steps:
       - uses: ioBroker/testing-action-adapter@v1
         with:
