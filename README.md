@@ -7,9 +7,11 @@
 
 Connects ioBroker to a **remote FRITZ!Box** via **WireGuard VPN**. The adapter exposes network devices, WAN status and FritzBox info as ioBroker states and provides a **TCP tunnel manager** so selected adapters can reach devices in the remote network — without forcing a full-tunnel for all traffic.
 
+**Platform:** This adapter requires a **Linux** ioBroker host (`wg-quick`, `wg`, `ip`). Windows and macOS are **not supported**.
+
 > Device / manufacturer: [AVM FRITZ!Box](https://avm.de/produkte/fritzbox/) · WireGuard: [wireguard.com](https://www.wireguard.com/)
 
-German documentation: [README.de.md](./README.de.md)
+German documentation: [README.de.md](./README.de.md) · API / objects: [Interfaces.md](./Interfaces.md)
 
 ## Features
 
@@ -42,6 +44,8 @@ On some hosts (Node with file capabilities and `sudo-rs`) also:
 ```bash
 sudo setcap cap_net_admin+ep /usr/bin/wg
 ```
+
+Run ioBroker as the normal `iobroker` user — **do not** run the adapter or js-controller as root. The `sudoers` rules and optional `setcap` grant only the minimum privileges WireGuard needs.
 
 ### Remote FRITZ!Box
 

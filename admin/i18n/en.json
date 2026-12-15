@@ -25,7 +25,7 @@
   "fritzPass": "FritzBox password",
   "webPort": "Web-UI port",
   "webPort_help": "Port of the adapter web interface for monitoring.",
-  "pollInterval": "Poll interval (seconds, min. 30)",
+  "pollInterval": "Poll interval (seconds, 30-3600)",
   "wgHelp": "Paste the complete FritzBox WireGuard .conf content. Prefer a desktop browser. Restart the adapter after saving.",
   "wgConfig": "WireGuard config (.conf content)",
   "wgConfig_help": "DNS lines and 0.0.0.0/0 are removed automatically. On identical subnets restrict AllowedIPs to single hosts.",
